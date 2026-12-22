@@ -1,0 +1,4 @@
+# Fichiers propres à l'interface Obsidian (disposition des fenêtres, corbeille)
+.obsidian/workspace*.json
+.obsidian/cache
+.trash/
