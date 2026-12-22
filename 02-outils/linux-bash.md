@@ -29,6 +29,8 @@ Une seule commande `apt` à la fois (verrou `/var/lib/dpkg/lock-frontend`).
 
 ## Raccourcis du terminal
 
+Liste complète : [Raccourcis](../08-raccourcis.md#terminal-linux-bash).
+
 | Touche | Effet |
 |---|---|
 | Tab | Compléter un nom de commande ou de fichier |

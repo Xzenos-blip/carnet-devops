@@ -22,6 +22,8 @@ Pourquoi pas Docker DX ni GitHub Copilot : voir [poste de travail](../01-prerequ
 
 ## Raccourcis utiles
 
+Liste complète : [Raccourcis](../08-raccourcis.md#vs-code).
+
 | Touche | Effet |
 |---|---|
 | Ctrl + ù | Ouvrir / fermer le terminal intégré |

@@ -19,6 +19,7 @@ du foyer que je déploie et exploite comme en entreprise :
 | [05 - Bonnes pratiques](05-bonnes-pratiques.md) | Méthode de travail, conventions, réflexes |
 | [06 - Questions d'entretien](06-questions-entretien.md) | Questions types et mes réponses |
 | [07 - Glossaire](07-glossaire.md) | Le vocabulaire DevOps expliqué simplement |
+| [08 - Raccourcis](08-raccourcis.md) | Raccourcis clavier par outil : Windows, terminal, Bash, VS Code, Obsidian, GitHub |
 
 ## Avancement
 
